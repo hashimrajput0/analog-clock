@@ -1,0 +1,80 @@
+body {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 5px;
+}
+.container {
+  height: 40vw;
+  width: 40vw;
+  background-image: url("clock.png");
+  background-size: 100%;
+  background-repeat: no-repeat;
+  position: relative;
+}
+.hour,
+.min,
+.sec {
+  position: absolute;
+  border-radius: 10px;
+  background-color: black;
+  opacity: 0.8;
+  transform-origin: bottom center;
+}
+.hour {
+  top: 20%;
+  left: 48.3%;
+  height: 30%;
+  width: 3%;
+}
+.min {
+  top: 15%;
+  left: 48.5%;
+  height: 35%;
+  width: 2.5%;
+}
+.sec {
+  top: 12%;
+  left: 49.1%;
+  height: 38%;
+  width: 1%;
+  background-color: black;
+}
+.buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.soundbtn {
+  height: 30px;
+  width: 30px;
+  background-image: url("nosound.png");
+  background-size: 100%;
+  background-repeat: no-repeat;
+}
+.soundbtnNOTACTIVE {
+  background-image: url("nosound.png");
+  background-size: 100%;
+  background-repeat: no-repeat;
+}
+.soundbtnACTIVE {
+
+  background-image: url("sound.png");
+  background-size: 100%;
+  background-repeat: no-repeat;
+}
+@media (min-width: 786px) {
+  .soundbtn {
+    height: 80px;
+    width: 80px;
+  }
+}
+@media (min-width: 1000px) {
+  .soundbtn {
+    height: 150px;
+    width: 150px;
+  }
+}
